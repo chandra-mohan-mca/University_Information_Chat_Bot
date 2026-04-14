@@ -5,7 +5,9 @@ chromadb
 langchain-huggingface
 langchain-community
 sentence-transformers
-torch
+torch --index-url https://download.pytorch.org/whl/cpu
+torchvision --index-url https://download.pytorch.org/whl/cpu
 pypdf
 python-dotenv
 pydantic==2.10.0
+streamlit-mic-recorder
